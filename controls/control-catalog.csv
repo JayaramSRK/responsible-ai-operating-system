@@ -1,0 +1,11 @@
+control_id,lifecycle,control_objective,starter_activity,evidence_example,accountable_role,review_trigger
+GOV-01,Intake,Establish a legitimate and bounded purpose,Document intended use affected people alternatives and exclusions,Approved intake record,Business owner,Material change in purpose or users
+GOV-02,Ownership,Assign decision and operational accountability,Name business product technical and risk owners,Named owners and decision record,Business owner,Owner change or unresolved accountability
+GOV-03,Data,Use data only under approved conditions,Record data categories source permissions retention and access,Data inventory and approval,Data owner,New data source or changed use
+GOV-04,Evaluation,Test performance and foreseeable failure modes,Define representative test cases acceptance criteria and known limits,Evaluation report with versioned test set,Product owner,Model prompt tool or context change
+GOV-05,Human oversight,Keep consequential decisions reviewable and contestable,Define reviewer authority escalation and fallback,Workflow test and reviewer guidance,Operational owner,Change in autonomy or decision impact
+GOV-06,Security,Reduce exposure to misuse and unauthorized access,Review identity access secrets integrations logging and incident paths,Security review and remediation record,Security owner,New integration or material threat change
+GOV-07,Monitoring,Detect drift incidents and control failures,Set measurable signals thresholds owners and response times,Monitoring plan and incident log,Operational owner,Threshold breach or recurring complaint
+GOV-08,Change,Control material system and provider changes,Track model provider configuration and release changes,Version history and change approval,Technical owner,Provider or version change
+GOV-09,Outcome,Verify user and business benefit without hiding harm,Compare authorized baseline and outcomes with affected-user feedback,Outcome review with limitations,Business owner,Periodic review or outcome divergence
+GOV-10,Retirement,Disable use safely when value or safety conditions fail,Define stop authority data disposition and transition path,Retirement checklist and closure record,Business owner,Stop trigger or end of approved period

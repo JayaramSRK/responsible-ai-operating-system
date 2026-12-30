@@ -1,32 +1,28 @@
 # Responsible AI Operating System
 
-Practical operating patterns for adopting generative AI with clear accountability, proportionate controls, and measurable business outcomes.
+A practical set of governance starters for accountable, proportionate, outcome-focused AI adoption. This repository is a reference model—not a certification, legal opinion, or substitute for organization-specific risk assessment.
 
-## Why this exists
+## Start here
 
-AI adoption fails when policy, product delivery, security, and executive decision-making operate as separate systems. This repository provides a lightweight reference model that connects them.
+- [Use-case intake template](templates/use-case-intake.md): capture purpose, affected people, data, autonomy, owners, and intended outcomes.
+- [Risk triage guide](docs/risk-triage.md): route cases based on impact and exposure; do not reduce consequential risks to an unreviewed numeric score.
+- [Control catalog](controls/control-catalog.csv): starter objectives, evidence, owners, and review points.
+- [Evaluation plan](docs/evaluation-plan.md): test quality, safety, and fairness against intended use and failure conditions.
+- [Roadmap](docs/roadmap.md): planned extensions.
 
-## Operating model
+## Operating loop
 
-1. **Classify the use case** — purpose, users, data sensitivity, impact, and autonomy.
-2. **Assign accountable ownership** — business owner, product owner, risk owner, and technical owner.
-3. **Apply proportionate controls** — privacy, security, evaluation, human oversight, monitoring, and incident response.
-4. **Measure outcomes** — adoption quality, risk signals, user value, cost, and realized benefits.
-5. **Improve continuously** — review evidence, update controls, and retire low-value use cases.
+1. Establish purpose, affected users, and a named accountable business owner.
+2. Triage impact, data sensitivity, autonomy, and foreseeable misuse.
+3. Decide whether to proceed, add controls, escalate, or stop.
+4. Evaluate the system in context before release; define human oversight and fallback.
+5. Monitor outcomes, incidents, changes, and cost; periodically renew or retire the use case.
 
-## Included
+## Applying these starters
 
-- AI use-case intake and triage
-- Governance roles and decision rights
-- Control catalog starter
-- Evaluation and monitoring prompts
-- Executive scorecard design
-
-## Status
-
-Early-stage reference implementation. Contributions are welcome from practitioners building safe, useful, and accountable AI systems.
+Adapt controls to applicable law, contracts, sector obligations, organizational policy, and the system's actual context. Record who made each decision, what evidence informed it, and when it must be revisited. Never place confidential or personal data in public examples.
 
 ## Related work
 
 - [Jayaram S portfolio](https://jayaramsrk.github.io/)
-- [AI Executive Dashboard](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard)
+- [Executive dashboard demonstration](https://github.com/JayaramSRK/JayaramSRK-AI-Executive-Dashboard)
